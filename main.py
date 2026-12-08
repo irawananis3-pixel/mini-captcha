@@ -6,7 +6,7 @@ not a robot, to $MAKEFUN_OUTPUT_DIR/entry.txt (default /output).
 
 import os
 
-ENTRY = "Your mouse wobbled just enough to look human, so I'll let you in. Don't make me regret it."
+ENTRY = "I watched your mouse wobble for 4.2 seconds. Humans wobble. Robots glide. You may enter \u2014 barely."
 
 
 def main() -> None:
